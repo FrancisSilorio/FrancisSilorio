@@ -17,7 +17,7 @@ jobs:
       - name: Generate animated contribution graph
         uses: Sur1ive/contribution-fx@v1
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: ${{ github.com/FrancisSilorio }}
           outputs: |
             dist/contribution-fx.svg?theme=neon&palette=github&mode=dark
 
