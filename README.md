@@ -17,6 +17,8 @@
 
 <br>
 
+<!-- PROJECT DATABASE -->
+
 <div align="center">
 
 <img src="assets/neon-projects.svg" width="100%" alt="Neon project database">
@@ -31,6 +33,8 @@
 
 <br>
 
+<!-- LIVE SYSTEM METRICS -->
+
 <div align="center">
 
 <img src="assets/neon-metrics.svg" width="100%" alt="Live system metrics">
@@ -43,57 +47,103 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=050805&height=55&section=header&text=CONTRIBUTION%20TRACKER&fontColor=39FF14&fontSize=22&animation=fadeIn" width="100%" alt="Contribution tracker heading">
-
-<br>
-
 <img
-src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/output/contribution-fx.svg"
+src="https://capsule-render.vercel.app/api?type=rect&color=050805&height=65&section=header&text=CONTRIBUTION%20TRACKER&fontColor=39FF14&fontSize=22&animation=fadeIn"
 width="100%"
-alt="Animated neon green GitHub contribution tracker">
+alt="Neon contribution tracker heading">
 
 <br><br>
 
-<img src="assets/github-stats.svg" width="100%" alt="GitHub statistics">
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/output/contribution-fx.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/output/contribution-fx-light.svg"
+    width="100%"
+    alt="GitHub contribution activity tracker">
+</picture>
 
-<img src="assets/language-matrix.svg" width="100%" alt="Programming language statistics">
+<br><br>
 
-<img src="assets/contribution-grid.svg" width="100%" alt="Contribution activity overview">
+<img
+src="assets/github-stats.svg"
+width="100%"
+alt="GitHub statistics">
+
+<img
+src="assets/language-matrix.svg"
+width="100%"
+alt="Programming language statistics">
+
+<img
+src="assets/contribution-grid.svg"
+width="100%"
+alt="GitHub contribution activity overview">
 
 </div>
 
 <br>
 
+<!-- TECHNOLOGY MATRIX -->
+
 <div align="center">
 
-<img src="assets/neon-tech.svg" width="100%" alt="Technology matrix heading">
+<img
+src="assets/neon-tech.svg"
+width="100%"
+alt="Neon technology matrix heading">
 
-<img src="assets/neon-tech-stack.svg" width="100%" alt="Neon technology stack">
+<img
+src="assets/neon-tech-stack.svg"
+width="100%"
+alt="Neon technology stack">
 
 </div>
 
 <br>
 
+<!-- CONTACT INTERFACE -->
+
 <div align="center">
 
-<img src="assets/neon-contact.svg" width="100%" alt="Neon contact interface">
+<img
+src="https://capsule-render.vercel.app/api?type=rect&color=050805&height=100&section=header&text=05%20%2F%2F%20CONTACT%20INTERFACE&fontColor=39FF14&fontSize=25&animation=fadeIn"
+width="100%"
+alt="Neon contact interface">
 
-<br>
+<br><br>
+
+<img
+src="https://img.shields.io/badge/CONNECTION-ONLINE-39FF14?style=for-the-badge&labelColor=050805"
+alt="Connection online">
+
+<br><br>
 
 <a href="https://github.com/FrancisSilorio">
-<img src="https://img.shields.io/badge/CONNECT_TO_GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805" alt="Connect to GitHub">
+<img
+src="https://img.shields.io/badge/CONNECT_TO_GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805"
+alt="Connect to GitHub">
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=FrancisSilorio&label=PROFILE%20VISITORS&color=39FF14&style=for-the-badge" alt="Profile visitors">
+<img
+src="https://komarev.com/ghpvc/?username=FrancisSilorio&label=PROFILE%20VISITORS&color=39FF14&style=for-the-badge"
+alt="Profile visitors">
 
 </div>
 
 <br>
 
+<!-- END OF TRANSMISSION -->
+
 <div align="center">
 
-<img src="assets/neon-footer.svg" width="100%" alt="Neon system footer">
+<img
+src="assets/neon-footer.svg"
+width="100%"
+alt="Neon system footer">
 
 </div>
