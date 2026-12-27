@@ -1,10 +1,14 @@
-
 name: Neon Contribution Tracker
 
 on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+
   schedule:
     - cron: "0 0 * * *"
-  workflow_dispatch:
 
 permissions:
   contents: write
@@ -15,16 +19,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Generate animated contribution graphs
+      - name: Generate contribution graph
         uses: Sur1ive/contribution-fx@v1
         with:
           github_user_name: FrancisSilorio
-          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/contribution-fx.svg?theme=neon&palette=github&mode=dark
             dist/contribution-fx-light.svg?theme=neon&palette=github&mode=light
 
-      - name: Publish contribution graphs
+      - name: Publish contribution graph
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
