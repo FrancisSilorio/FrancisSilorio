@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="assets/neon-identity.svg" width="100%" alt="Identity dashboard">
+<img src="assets/neon-identity.svg" width="100%" alt="Neon identity dashboard">
 
 </div>
 
@@ -19,11 +19,11 @@
 
 <div align="center">
 
-<img src="assets/neon-projects.svg" width="100%" alt="Project database">
+<img src="assets/neon-projects.svg" width="100%" alt="Neon project database">
 
-<img src="assets/neon-project-card.svg" width="100%" alt="Project archive">
+<img src="assets/neon-project-card.svg" width="100%" alt="Neon project archive">
 
-<a href="https://github.com/YOUR_USERNAME/Three-Years-of-Friendship">
+<a href="https://github.com/FrancisSilorio/Three-Years-of-Friendship">
 <img src="https://img.shields.io/badge/OPEN_PROJECT-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805" alt="Open project repository">
 </a>
 
@@ -45,9 +45,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=050805&height=55&section=header&text=CONTRIBUTION%20TRACKER&fontColor=39FF14&fontSize=22&animation=fadeIn" width="100%" alt="Contribution tracker heading">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/contribution-fx.svg" width="100%" alt="GitHub contribution activity tracker">
-
 <br>
+
+<img
+src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/output/contribution-fx.svg"
+width="100%"
+alt="Animated neon green GitHub contribution tracker">
+
+<br><br>
 
 <img src="assets/github-stats.svg" width="100%" alt="GitHub statistics">
 
@@ -75,13 +80,13 @@
 
 <br>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/FrancisSilorio">
 <img src="https://img.shields.io/badge/CONNECT_TO_GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805" alt="Connect to GitHub">
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VISITORS&color=39FF14&style=for-the-badge" alt="Profile visitors">
+<img src="https://komarev.com/ghpvc/?username=FrancisSilorio&label=PROFILE%20VISITORS&color=39FF14&style=for-the-badge" alt="Profile visitors">
 
 </div>
 
