@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+<title id="t">FRANCE — Cyberpunk Green Neon</title><desc id="d">Dark cyberpunk skyline with green neon grid and glitch typography.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#07110c"/><stop offset="1" stop-color="#020604"/></linearGradient>
+<linearGradient id="neon"><stop stop-color="#8dffb1"/><stop offset=".5" stop-color="#00ff66"/><stop offset="1" stop-color="#00b84a"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#8dffb1" stroke-opacity=".08"/></pattern>
+<pattern id="grid" width="44" height="24" patternUnits="userSpaceOnUse"><path d="M44 0H0V24" fill="none" stroke="#00ff66" stroke-opacity=".18"/></pattern>
+</defs>
+<rect width="1200" height="300" fill="url(#bg)"/>
+<path d="M0 205L1200 205M0 245L1200 245" stroke="#00ff66" stroke-opacity=".18"/>
+<path d="M0 300L600 170L1200 300" fill="none" stroke="#00ff66" stroke-opacity=".4"/>
+<path d="M0 300L600 170L1200 300" fill="url(#grid)" opacity=".8"/>
+<g fill="#071b10" stroke="#00ff66" stroke-opacity=".55">
+<path d="M42 205V110H112V205M128 205V75H190V205M208 205V130H265V205M920 205V105H980V205M994 205V58H1060V205M1075 205V122H1150V205"/>
+<path d="M57 130h12v10H57zm25 0h12v10H82zm-25 22h12v10H57zm25 0h12v10H82zm68-60h12v10h-12zm0 22h12v10h-12zm0 22h12v10h-12zm0 22h12v10h-12zM1010 80h12v10h-12zm25 0h12v10h-12zm-25 22h12v10h-12zm25 22h12v10h-12z"/>
+</g>
+<g stroke="#00ff66" stroke-opacity=".55" fill="none"><path d="M20 32H250l20 20h170M1180 32H950l-20 20H760M20 270h220l18-18h160M1180 270H960l-18-18H760"/></g>
+<text x="600" y="45" fill="#8dffb1" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="5">[ NEURAL NETWORK // USER PROFILE ]</text>
+<text x="603" y="157" fill="#00ff66" opacity=".45" text-anchor="middle" font-family="monospace" font-size="82" font-weight="900" letter-spacing="8">FRANCE</text>
+<text x="597" y="151" fill="#eafff0" text-anchor="middle" font-family="monospace" font-size="82" font-weight="900" letter-spacing="8" filter="url(#glow)">FRANCE</text>
+<text x="600" y="185" fill="#8dffb1" text-anchor="middle" font-family="monospace" font-size="15" letter-spacing="4">FRANCE SILORIO // NKDEV</text>
+<rect width="1200" height="300" fill="url(#scan)"/>
+<path d="M0 8H1200M0 292H1200" stroke="#00ff66" stroke-width="2" filter="url(#glow)"/>
+</svg>

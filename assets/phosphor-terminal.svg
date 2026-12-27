@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Phosphor Terminal</title><desc id="d">A phosphor green terminal panel with profile commands.</desc>
+<defs><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="s" width="3" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#b6ffd0" stroke-opacity=".05"/></pattern></defs>
+<rect x="2" y="2" width="1196" height="416" rx="12" fill="#030906" stroke="#00ff66" stroke-width="2"/>
+<rect x="2" y="2" width="1196" height="42" rx="12" fill="#0a1b10"/><path d="M2 44H1198" stroke="#00ff66" stroke-opacity=".65"/>
+<circle cx="28" cy="23" r="6" fill="#00ff66"/><circle cx="49" cy="23" r="6" fill="#8dffb1"/><circle cx="70" cy="23" r="6" fill="#345b42"/>
+<text x="600" y="28" fill="#aaffc2" font-family="monospace" font-size="15" text-anchor="middle" letter-spacing="3">PHOSPHOR TERMINAL // SESSION 001</text>
+<g font-family="monospace" font-size="22" fill="#b6ffd0">
+<text x="42" y="92" fill="#00ff66" filter="url(#g)">$ whoami</text><text x="190" y="92">France Silorio</text>
+<text x="42" y="137" fill="#00ff66" filter="url(#g)">$ handle</text><text x="190" y="137">@FrancisSilorio</text>
+<text x="42" y="182" fill="#00ff66" filter="url(#g)">$ role</text><text x="190" y="182">NKDEV</text>
+<text x="42" y="227" fill="#00ff66" filter="url(#g)">$ location</text><text x="190" y="227">Philippines</text>
+<text x="42" y="272" fill="#00ff66" filter="url(#g)">$ status</text><text x="190" y="272">Building / Learning / Shipping</text>
+<text x="42" y="337" fill="#00ff66" filter="url(#g)">$ open github --user FrancisSilorio</text>
+<text x="42" y="378" fill="#8dffb1">CONNECTION ESTABLISHED <tspan fill="#00ff66">▮</tspan></text>
+</g><rect width="1200" height="420" rx="12" fill="url(#s)"/>
+</svg>

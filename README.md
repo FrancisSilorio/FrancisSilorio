@@ -1,44 +1,51 @@
-<!--
-  Cyberpunk Neon GitHub Profile README
-  Profile: France Silorio (@FrancisSilorio)
-  The hero below loads the original Cyberpunk Neon SVG from its author's gallery.
-  To self-host a personalized copy, use the gallery's Personalise form and replace
-  the remote image URL with the generated local SVG path.
--->
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://beydemirfurkan.github.io/awesome-github-profile/assets/themed/cyberpunk-neon.svg"
-    alt="Cyberpunk Neon vaporwave banner"
-    width="100%"
-  />
-</p>
+<img src="assets/cyberpunk-green-header.svg" width="100%" alt="Cyberpunk green neon header — FRANCE">
 
-<h1 align="center">FRANCE</h1>
-<h3 align="center">France Silorio · <a href="https://github.com/FrancisSilorio">@FrancisSilorio</a></h3>
+<img src="assets/phosphor-terminal.svg" width="100%" alt="Phosphor terminal interface">
 
-<p align="center">
-  <code>NKDEV</code> · Developer
-</p>
+### `FRANCE SILORIO` · `@FrancisSilorio`
+**NKDEV // DEVELOPER PROFILE**
+
+`[ SYSTEM ONLINE ]` &nbsp; `[ PHILIPPINES ]` &nbsp; `[ GREEN NEON BUILD ]`
+
+</div>
 
 ---
 
-### ABOUT
+## `01 // IDENTITY`
 
-Hey, I'm France. Welcome to my corner of GitHub.
+```text
+┌─[ FRANCIS@NEON-NET ]─[ ~/profile ]──────────────────────────┐
+│ USER      : France Silorio                                 │
+│ HANDLE    : @FrancisSilorio                                │
+│ ROLE      : NKDEV                                          │
+│ LOCATION  : Philippines                                    │
+│ STATUS    : Building, learning, and shipping.             │
+└────────────────────────────────────────────────────────────┘
+```
 
-### PROJECTS
+## `02 // PROJECT DATABASE`
 
-- **[Three-Years-of-Friendship](https://github.com/FrancisSilorio/Three-Years-of-Friendship)** — A CSS project.
+| PROJECT | DESCRIPTION | SOURCE |
+|:--|:--|:--|
+| Three Years of Friendship | CSS project | [Open repository](https://github.com/FrancisSilorio/Three-Years-of-Friendship) |
 
-### CONNECT
+## `03 // LIVE SYSTEM METRICS`
 
-<p align="center">
-  <a href="https://github.com/FrancisSilorio">GitHub</a>
-</p>
+<img src="assets/github-stats.svg" width="100%" alt="GitHub profile statistics">
+<img src="assets/language-matrix.svg" width="100%" alt="Top languages">
+<img src="assets/contribution-grid.svg" width="100%" alt="Contribution activity">
 
----
+## `04 // TECH STACK`
 
-<p align="center">
-  <sub>Built with the Cyberpunk Neon profile template · Vaporwave grid / chromatic neon aesthetic</sub>
-</p>
+`HTML` · `CSS` · `JavaScript` · `Python` · `Git` · `GitHub`
+
+## `05 // CONTACT`
+
+- GitHub: [@FrancisSilorio](https://github.com/FrancisSilorio)
+
+<div align="center">
+<img src="assets/cyberpunk-green-footer.svg" width="100%" alt="Neon green system footer">
+`END OF TRANSMISSION // FRANCIS@NEON-NET`
+</div>
