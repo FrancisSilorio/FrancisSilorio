@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" role="img" aria-labelledby="t d">
+<title id="t">Astronaut ASCII portrait placeholder</title><desc id="d">Green ASCII astronaut fallback; replaced with an avatar-derived portrait by the workflow.</desc>
+<rect width="420" height="220" rx="10" fill="#050905" stroke="#39ff14" stroke-opacity=".6"/>
+<g fill="#39ff14" font-family="monospace" font-size="13" text-anchor="middle">
+<text x="210" y="28">. . . AVATAR BUFFER . . .</text><text x="210" y="56">       .--------.       </text><text x="210" y="73">      /  .----.  \      </text><text x="210" y="90">     |  /      \  |     </text><text x="210" y="107">     | |  o  o  | |     </text><text x="210" y="124">     |  \  __  /  |     </text><text x="210" y="141">      \  '----'  /      </text><text x="210" y="158">       '---||---'       </text><text x="210" y="175">          /  \          </text><text x="210" y="198" font-size="11">ASTRONAUT FALLBACK // AWAITING AVATAR</text></g></svg>
