@@ -10,7 +10,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 A = ROOT / "assets"
-USER = os.environ["GITHUB_USERNAME"]
+USER = os.environ["FrancisSilorio"]
 TOKEN = os.getenv("GH_PROFILE_TOKEN", "")
 GREEN, BG = "#39FF14", "#050905"
 
