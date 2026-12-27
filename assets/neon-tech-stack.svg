@@ -1,0 +1,37 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="200" viewBox="0 0 1000 200">
+  <rect width="1000" height="200" rx="10" fill="#050905" stroke="#39FF14" stroke-width="2"/>
+  <text x="30" y="35" fill="#39FF14" font-family="monospace" font-size="19" font-weight="bold">TECHNOLOGY DETECTION // 006 MODULES</text>
+
+  <g font-family="monospace" font-weight="bold" font-size="15" text-anchor="middle">
+    <g fill="#39FF14" stroke="#39FF14">
+      <rect x="25" y="60" width="145" height="105" rx="6" fill="#102410"/>
+      <rect x="185" y="60" width="145" height="105" rx="6" fill="#102410"/>
+      <rect x="345" y="60" width="145" height="105" rx="6" fill="#102410"/>
+      <rect x="505" y="60" width="145" height="105" rx="6" fill="#102410"/>
+      <rect x="665" y="60" width="145" height="105" rx="6" fill="#102410"/>
+      <rect x="825" y="60" width="145" height="105" rx="6" fill="#102410"/>
+    </g>
+    <g fill="#39FF14" stroke="none" font-size="27">
+      <text x="97" y="112">HTML</text>
+      <text x="257" y="112">CSS</text>
+      <text x="417" y="112">JS</text>
+      <text x="577" y="112">PY</text>
+      <text x="737" y="112">GIT</text>
+      <text x="897" y="112">GH</text>
+    </g>
+    <g fill="#B6FFB6" stroke="none" font-size="11">
+      <text x="97" y="142">MARKUP</text>
+      <text x="257" y="142">STYLING</text>
+      <text x="417" y="142">SCRIPTING</text>
+      <text x="577" y="142">PYTHON</text>
+      <text x="737" y="142">VERSION</text>
+      <text x="897" y="142">PLATFORM</text>
+    </g>
+  </g>
+
+  <rect x="25" y="178" width="950" height="3" fill="#173517"/>
+  <rect x="25" y="178" width="950" height="3" fill="#39FF14">
+    <animate attributeName="width" values="0;950;0" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

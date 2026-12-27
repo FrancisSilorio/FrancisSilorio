@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190">
+  <rect width="1000" height="190" rx="10" fill="#050905" stroke="#39FF14" stroke-width="2"/>
+  <rect x="0" y="0" width="1000" height="42" rx="8" fill="#102410"/>
+  <text x="25" y="27" fill="#39FF14" font-family="monospace" font-size="17" font-weight="bold">PROJECT ARCHIVE // DATABASE 001</text>
+
+  <text x="30" y="70" fill="#527A52" font-family="monospace" font-size="13">PROJECT</text>
+  <text x="450" y="70" fill="#527A52" font-family="monospace" font-size="13">DESCRIPTION</text>
+  <text x="790" y="70" fill="#527A52" font-family="monospace" font-size="13">SOURCE</text>
+
+  <path d="M20 82H980" stroke="#39FF14" opacity=".5"/>
+
+  <text x="30" y="115" fill="#39FF14" font-family="monospace" font-size="17">THREE YEARS OF FRIENDSHIP</text>
+  <text x="450" y="115" fill="#B6FFB6" font-family="monospace" font-size="15">CREATIVE CSS PROJECT</text>
+
+  <rect x="785" y="94" width="185" height="38" rx="4" fill="#102410" stroke="#39FF14">
+    <animate attributeName="stroke-opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="877" y="118" fill="#39FF14" font-family="monospace" font-size="13" text-anchor="middle">VIEW REPOSITORY</text>
+
+  <path d="M20 145H980" stroke="#39FF14" opacity=".3"/>
+  <text x="30" y="170" fill="#527A52" font-family="monospace" font-size="12">STATUS: ARCHIVED // TYPE: WEB DEVELOPMENT</text>
+  <circle cx="960" cy="164" r="4" fill="#39FF14">
+    <animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/>
+  </circle>
+</svg>
