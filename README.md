@@ -1,20 +1,72 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
-  <rect width="1000" height="180" rx="8" fill="#030603" stroke="#39FF14" stroke-width="2"/>
-  <path d="M0 25H1000" stroke="#39FF14" opacity=".4"/>
+<div align="center">
 
-  <text x="500" y="65" text-anchor="middle" fill="#39FF14" font-family="monospace" font-size="23" font-weight="bold">
-    SYSTEM STATUS: OPERATIONAL
-    <animate attributeName="opacity" values=".6;1;.6" dur="2s" repeatCount="indefinite"/>
-  </text>
+<img src="assets/neon-header.svg" width="100%" alt="Neon profile header">
 
-  <text x="500" y="100" text-anchor="middle" fill="#B6FFB6" font-family="monospace" font-size="15">
-    KEEP BUILDING. KEEP LEARNING. KEEP CREATING.
-  </text>
+<img src="assets/neon-boot.svg" width="100%" alt="Animated system boot sequence">
 
-  <path d="M100 120H900" stroke="#39FF14" opacity=".5"/>
+</div>
 
-  <text x="500" y="150" text-anchor="middle" fill="#39FF14" font-family="monospace" font-size="13" letter-spacing="3">
-    END OF TRANSMISSION // NEON-NET
-  </text>
-</svg>
+---
+
+<div align="center">
+<img src="assets/neon-identity.svg" width="100%" alt="Neon identity dashboard">
+</div>
+
+---
+
+<div align="center">
+<img src="assets/neon-projects.svg" width="100%" alt="Project database">
+</div>
+
+### PROJECT ARCHIVE
+
+| PROJECT | DESCRIPTION | SOURCE |
+|:--|:--|:--|
+| Three Years of Friendship | Creative CSS project | [VIEW REPOSITORY](https://github.com/YOUR_USERNAME/Three-Years-of-Friendship) |
+
+---
+
+<div align="center">
+
+### `03 // LIVE SYSTEM METRICS`
+
+<img src="assets/github-stats.svg" width="100%" alt="GitHub statistics">
+
+<img src="assets/language-matrix.svg" width="100%" alt="Language statistics">
+
+<img src="assets/contribution-grid.svg" width="100%" alt="Contribution activity">
+
+</div>
+
+---
+
+<div align="center">
+<img src="assets/neon-tech.svg" width="100%" alt="Technology matrix">
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github&theme=dark" alt="HTML CSS JavaScript Python Git GitHub">
+
+</div>
+
+---
+
+<div align="center">
+<img src="assets/neon-contact.svg" width="100%" alt="Contact interface">
+
+<br>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805" alt="GitHub profile">
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="assets/neon-footer.svg" width="100%" alt="Neon animated footer">
+
+</div>
