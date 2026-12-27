@@ -1,78 +1,44 @@
- <div align="center">
+<!--
+  Cyberpunk Neon GitHub Profile README
+  Profile: France Silorio (@FrancisSilorio)
+  The hero below loads the original Cyberpunk Neon SVG from its author's gallery.
+  To self-host a personalized copy, use the gallery's Personalise form and replace
+  the remote image URL with the generated local SVG path.
+-->
 
-<img src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/main/assets/terminal-header.svg" alt="Phosphor terminal boot sequence" width="100%">
+<p align="center">
+  <img
+    src="https://beydemirfurkan.github.io/awesome-github-profile/assets/themed/cyberpunk-neon.svg"
+    alt="Cyberpunk Neon vaporwave banner"
+    width="100%"
+  />
+</p>
 
-<img src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/main/assets/avatar-ascii.svg" alt="ASCII portrait" width="220">
+<h1 align="center">FRANCE</h1>
+<h3 align="center">France Silorio · <a href="https://github.com/FrancisSilorio">@FrancisSilorio</a></h3>
 
-```text
-┌──────────────────────────────────────────────────────────────────┐
-│ USER     : France Silorio                                        │
-│ HANDLE   : @FrancisSilorio                                       │
-│ ROLE     : NKDEV                                                  │
-│ LOCATION : PHP                                                    │
-│ STATUS   : BUILDING                                               │
-└──────────────────────────────────────────────────────────────────┘
-```
-
-### BUILDING USEFUL THINGS. LEARNING IN PUBLIC.
-
-`> Developer | Technology | Continuous Learning`
-
-[GitHub](https://github.com/FrancisSilorio)
-
-</div>
+<p align="center">
+  <code>NKDEV</code> · Developer
+</p>
 
 ---
 
-## `01 / SYSTEM REPORT`
+### ABOUT
 
-Live public GitHub profile telemetry, refreshed automatically by GitHub Actions.
+Hey, I'm France. Welcome to my corner of GitHub.
 
-<img src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/main/assets/system-report.svg" alt="Live GitHub system report" width="100%">
+### PROJECTS
 
-## `02 / PROJECT DIRECTORY`
+- **[Three-Years-of-Friendship](https://github.com/FrancisSilorio/Three-Years-of-Friendship)** — A CSS project.
 
-```bash
-$ ls -lah ./featured-projects/
-```
+### CONNECT
 
-No featured projects have been added to this directory yet.
+<p align="center">
+  <a href="https://github.com/FrancisSilorio">GitHub</a>
+</p>
 
-Explore my repositories:
+---
 
-[OPEN PROJECT REPOSITORIES →](https://github.com/FrancisSilorio?tab=repositories)
-
-## `03 / LANGUAGE MATRIX`
-
-Programming language distribution across public repositories.
-
-<img src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/main/assets/language-stats.svg" alt="Programming language statistics" width="100%">
-
-## `04 / CONTRIBUTION MONITOR`
-
-GitHub contribution activity over the rolling twelve-month period.
-
-<img src="https://raw.githubusercontent.com/FrancisSilorio/FrancisSilorio/main/assets/contribution-activity.svg" alt="GitHub contribution activity" width="100%">
-
-<sub>Full contribution calendar and streak data require the optional GH_PROFILE_TOKEN secret.</sub>
-
-## `05 / NETWORK INTERFACES`
-
-```text
-$ connect --list
-[01] GITHUB      https://github.com/FrancisSilorio
-[02] PROJECTS    https://github.com/FrancisSilorio?tab=repositories
-```
-
-<div align="center">
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│ END OF TRANSMISSION                                           │
-│ KEEP SHIPPING. KEEP EXPLORING.                                │
-└──────────────────────────────────────────────────────────────┘
-```
-
-`THEME: GREEN_PHOSPHOR · TELEMETRY: AUTOMATED`
-
-</div>
+<p align="center">
+  <sub>Built with the Cyberpunk Neon profile template · Vaporwave grid / chromatic neon aesthetic</sub>
+</p>
