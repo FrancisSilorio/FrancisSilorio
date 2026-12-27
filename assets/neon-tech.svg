@@ -1,0 +1,10 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+  <rect width="1000" height="110" rx="8" fill="#050905" stroke="#39FF14" stroke-width="2"/>
+  <text x="30" y="45" fill="#39FF14" font-family="monospace" font-size="25" font-weight="bold">04 // TECHNOLOGY MATRIX</text>
+  <text x="30" y="77" fill="#B6FFB6" font-family="monospace" font-size="13">TECH STACK DETECTED // ALL SYSTEMS READY</text>
+  <path d="M30 90H970" stroke="#39FF14" opacity=".4"/>
+  <rect x="30" y="87" width="940" height="3" fill="#39FF14">
+    <animate attributeName="width" values="0;940;0" dur="5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

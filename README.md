@@ -1,110 +1,20 @@
-<div align="center">
 
-<img src="assets/cyberpunk-green-header.svg" width="100%" alt="Neon green cyberpunk header">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+  <rect width="1000" height="180" rx="8" fill="#030603" stroke="#39FF14" stroke-width="2"/>
+  <path d="M0 25H1000" stroke="#39FF14" opacity=".4"/>
 
-<br>
+  <text x="500" y="65" text-anchor="middle" fill="#39FF14" font-family="monospace" font-size="23" font-weight="bold">
+    SYSTEM STATUS: OPERATIONAL
+    <animate attributeName="opacity" values=".6;1;.6" dur="2s" repeatCount="indefinite"/>
+  </text>
 
-🟢 FRANCE SILORIO
-@Francis · NKDEV
+  <text x="500" y="100" text-anchor="middle" fill="#B6FFB6" font-family="monospace" font-size="15">
+    KEEP BUILDING. KEEP LEARNING. KEEP CREATING.
+  </text>
 
-FULL-STACK DEVELOPER IN PROGRESS // DIGITAL BUILDER
+  <path d="M100 120H900" stroke="#39FF14" opacity=".5"/>
 
-!SYSTEM !LOCATION !THEME
-
-<img src="assets/phosphor-terminal.svg" width="100%" alt="Phosphor terminal interface">
-
-INITIALIZING PROFILE...
-LOADING DEVELOPER MODULES...
-[ ACCESS GRANTED ]
-
-</div>
-
-01 // IDENTITY
-text
-╔══════════════════════════════════════════════════════════╗
-║                  NEON-NET // USER DATA                  ║
-╠══════════════════════════════════════════════════════════╣
-║  USER       : FRANCE SILORIO                            ║
-║  HANDLE     : @Francis                                  ║
-║  ROLE       : NKDEV                                     ║
-║  LOCATION   : PHILIPPINES                               ║
-║  STATUS     : BUILDING // LEARNING // SHIPPING          ║
-║  MODE       : ALWAYS EVOLVING                           ║
-╚══════════════════════════════════════════════════════════╝
-
-// Turning ideas into code, one project at a time.
-02 // PROJECT DATABASE
-
-<table>
-<tr>
-<td width="100%">
-
-🟢 THREE YEARS OF FRIENDSHIP
-
-TYPE: CSS / CREATIVE WEB PROJECT
-
-A creative project celebrating three years of friendship through web design and code.
-
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-39FF14?style=for-the-badge&logo=github&logoColor=black" alt="View repository">
-
-</td>
-</tr>
-</table>
-
-03 // LIVE SYSTEM METRICS
-
-<div align="center">
-
-<img src="assets/github-stats.svg" width="100%" alt="GitHub statistics">
-
-<br>
-
-<img src="assets/language-matrix.svg" width="100%" alt="Programming language matrix">
-
-<br>
-
-<img src="assets/contribution-grid.svg" width="100%" alt="Contribution activity">
-
-</div>
-
-04 // TECHNOLOGY MATRIX
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github&theme=dark" alt="Technology stack">
-
-<br><br>
-
-!HTML !CSS !JavaScript !Python !Git !GitHub
-
-</div>
-
-05 // CONTACT & CONNECTION
-
-<div align="center">
-
-<a href="https://github.com/Francis">
-<img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=black&labelColor=050805" alt="GitHub">
-</a>
-
-<br><br>
-
-ESTABLISHING CONNECTION...
-
-[ GITHUB CONNECTION AVAILABLE ]
-
-</div>
-
-<div align="center">
-
-<img src="assets/cyberpunk-green-footer.svg" width="100%" alt="Neon green cyberpunk footer">
-
-SYSTEM STATUS: OPERATIONAL
-
-KEEP BUILDING. KEEP LEARNING. KEEP CREATING.
-
-END OF TRANSMISSION // NEON-NET
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=39FF14&height=100&section=footer" width="100%" alt="Neon green wave footer">
-
-</div>
+  <text x="500" y="150" text-anchor="middle" fill="#39FF14" font-family="monospace" font-size="13" letter-spacing="3">
+    END OF TRANSMISSION // NEON-NET
+  </text>
+</svg>

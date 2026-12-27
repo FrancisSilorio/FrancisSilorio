@@ -1,0 +1,11 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110">
+  <rect width="1000" height="110" rx="8" fill="#050905" stroke="#39FF14" stroke-width="2"/>
+  <rect x="0" y="0" width="8" height="110" fill="#39FF14"/>
+  <text x="35" y="48" font-family="monospace" font-size="25" fill="#39FF14" font-weight="bold">02 // PROJECT DATABASE</text>
+  <text x="35" y="78" font-family="monospace" font-size="13" fill="#B6FFB6">SCANNING REPOSITORIES // PROJECT ARCHIVE ONLINE</text>
+  <circle cx="950" cy="55" r="12" fill="none" stroke="#39FF14" stroke-width="2">
+    <animate attributeName="r" values="5;18;5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

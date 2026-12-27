@@ -1,0 +1,10 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140">
+  <rect width="1000" height="140" rx="8" fill="#050905" stroke="#39FF14" stroke-width="2"/>
+  <text x="35" y="48" fill="#39FF14" font-family="monospace" font-size="25" font-weight="bold">05 // CONTACT & CONNECTION</text>
+  <text x="35" y="85" fill="#B6FFB6" font-family="monospace" font-size="15">ESTABLISHING CONNECTION...</text>
+  <text x="35" y="115" fill="#39FF14" font-family="monospace" font-size="15">[ GITHUB CONNECTION AVAILABLE ]</text>
+  <circle cx="950" cy="75" r="8" fill="#39FF14">
+    <animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
